@@ -1,5 +1,11 @@
 # Proyecto Semana 3 — Sprint 2: Autenticación y Autorización
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Instrucciones
 
 Con el diseño ya fijado (`2-practicas/01-taller-diseno-de-autenticacion/`), este bloque es

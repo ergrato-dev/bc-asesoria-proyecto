@@ -1,5 +1,11 @@
 # Proyecto Semana 1 — Plan de Trabajo y Sprint 0
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Instrucciones
 
 Con el entorno ya configurado (`2-practicas/01-taller-configuracion-entorno/`), este entregable

@@ -1,5 +1,11 @@
 # Proyecto Semana 4 — Sprint 3: API CRUD de Entidades Core
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Instrucciones
 
 Con el patrón de diseño de endpoints resuelto en `2-practicas/01-taller-diseno-de-endpoints-rest/`,

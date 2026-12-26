@@ -1,5 +1,11 @@
 # Proyecto Semana 2 — Sprint 1: Dominio y Persistencia
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Instrucciones
 
 Con la técnica practicada en `2-practicas/01-taller-modelado-de-dominio/`, este sprint construye
